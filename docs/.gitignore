@@ -1,0 +1,27 @@
+# .NET build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userprefs
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+
+# Test results
+TestResults/
+*.trx
+coverage*/
+
+# Date si loguri generate la rulare
+data/*.json
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

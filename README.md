@@ -72,5 +72,5 @@ Responsabilități tehnice:
 
 - Ciclul de viață al sesiunii
 - Persistența datelor în format JSON
-
+### Diagrama de clase
 - ![Diagrama de clase](docs/diagrama-clase-v2.png)

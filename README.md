@@ -6,7 +6,7 @@
 
 ## Împărțirea muncii propusă
 
-### Nume Prenume 1 - Locuri de parcare, vehicule și abonamente
+### Olah Kristian-Daniel - Locuri de parcare, vehicule și abonamente
 
 Funcționalități:
 
@@ -52,7 +52,7 @@ Responsabilități tehnice:
 
 - Încapsulare și validarea datelor
 
-### Rusu Mihai- Utilizatori, contestații și rapoarte
+### Rusu Mihai - Utilizatori, contestații și rapoarte
 
 Funcționalități:
 
